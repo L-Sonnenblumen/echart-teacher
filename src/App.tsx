@@ -57,6 +57,7 @@ export default function App() {
       } else {
         if (location.pathname.startsWith('/manage') && getLoginType() === 'admin') {
           try {
+            // 
             // 关键修改：
             // 1. dispatch(getUserInfoAsync()) 返回一个 Promise<Action>
             // 2. .unwrap() 会返回 thunk 中 return 的数据 (UserInfoPayload)，如果出错则抛出异常
